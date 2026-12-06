@@ -26,9 +26,9 @@ function head({ lang, title, desc, root, extra = "" }) {
 ${extra}</head>`;
 }
 
-const entry = ({ when, name, text }) => `<li class="entry">
+const entry = (level) => ({ when, name, text }) => `<li class="entry">
 <p class="when">${esc(when)}</p>
-<div><h3>${esc(name)}</h3><p>${esc(text)}</p></div>
+<div><h${level}>${esc(name)}</h${level}><p>${esc(text)}</p></div>
 </li>`;
 
 const row = ([term, text]) => `<div><dt>${esc(term)}</dt><dd>${esc(text)}</dd></div>`;
@@ -47,7 +47,7 @@ const bodies = {
 <section class="wrap split"><h2>${esc(t.nowTitle)}</h2><div><p>${esc(t.now)}</p><p><a class="button" href="contact.html">${esc(t.cta)}</a></p></div></section>`;
   },
 
-  education: (t) => `<ol class="entries wrap">${list(t.places, entry)}</ol>
+  education: (t) => `<ol class="entries wrap">${list(t.places, entry(2))}</ol>
 <section class="wrap"><h2>${esc(t.doneTitle)}</h2><p>${esc(t.doneIntro)}</p>
 ${list(t.groups, (g) => `<div class="split"><h3>${esc(g.name)}</h3><dl class="rows">${list(g.items, row)}</dl></div>`)}</section>
 <section class="pale"><div class="wrap split"><h2>${esc(t.currentTitle)}</h2><ul class="plain">${list(t.current, (c) => `<li>${esc(c)}</li>`)}</ul></div></section>
@@ -56,9 +56,9 @@ ${list(t.groups, (g) => `<div class="split"><h3>${esc(g.name)}</h3><dl class="ro
   projects: (t, all, cfg) => `<ul class="projects wrap">${list(t.items, (p) => `<li>
 <h2>${esc(p.name)}</h2><div><p class="meta"><span class="status${p.progress ? " now" : ""}">${esc(p.progress ? t.progress : t.done)}</span> ${esc(p.meta)}</p>
 <p>${esc(p.text)}</p></div></li>`)}</ul>
-<p class="wrap after"><a class="button" href="${esc(cfg.github)}" rel="me noopener">${esc(t.more)}</a></p>`,
+<div class="wrap after"><a class="button" href="${esc(cfg.github)}" rel="me noopener">${esc(t.more)}</a></div>`,
 
-  activities: (t) => `<section class="wrap"><h2>${esc(t.workTitle)}</h2><ul class="entries">${list(t.work, entry)}</ul></section>
+  activities: (t) => `<section class="wrap"><h2>${esc(t.workTitle)}</h2><ul class="entries">${list(t.work, entry(3))}</ul></section>
 <section class="pale"><div class="wrap split"><h2>${esc(t.achTitle)}</h2><ul class="plain">${list(t.ach, (a) => `<li>${esc(a)}</li>`)}</ul></div></section>
 <section class="wrap split" id="clubs"><h2>${esc(t.clubTitle)}</h2><p>${esc(t.club)}</p></section>
 <section class="wrap split"><h2>${esc(t.hobbyTitle)}</h2><p>${esc(t.hobby)}</p></section>
