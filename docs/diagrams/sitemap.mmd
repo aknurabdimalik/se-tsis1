@@ -1,0 +1,14 @@
+flowchart TD
+  R["/ language entry page"] --> KK["/kk/ Home"]
+  R --> RU["/ru/ Home"]
+  R --> EN["/en/ Home"]
+  EN --> E1["education.html"]
+  EN --> E2["projects.html"]
+  EN --> E3["activities.html"]
+  EN --> E4["contact.html"]
+  KK -.->|"same four pages"| K1["kk/*.html"]
+  RU -.->|"same four pages"| U1["ru/*.html"]
+  K1 <-.->|"language selector keeps the page"| U1
+  N["404.html in three languages"] --> KK
+  N --> RU
+  N --> EN

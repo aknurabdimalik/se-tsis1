@@ -1,0 +1,22 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser
+  participant S as InfinityFree server
+  participant J as app.js
+  participant M as Visitor's mail app
+  V->>B: Open /ru/contact.html
+  B->>S: GET page, style.css, app.js, fonts
+  S-->>B: Static files over HTTPS
+  V->>B: Choose "Қазақша"
+  B->>J: click on language link
+  J->>J: Save "kk" in localStorage (if available)
+  B->>S: GET /kk/contact.html
+  S-->>B: Same page in Kazakh
+  V->>J: Submit the form
+  alt a field is wrong
+    J-->>V: Message in Kazakh, focus on first wrong field
+  else all fields are right
+    J->>M: mailto: link with subject and text
+    J-->>V: Status text and "copy address" fallback
+    Note over J,S: Nothing is sent to the website
+  end

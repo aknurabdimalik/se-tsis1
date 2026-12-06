@@ -1,0 +1,25 @@
+flowchart LR
+  subgraph Source["Source repository"]
+    C1["content/kk.json"]
+    C2["content/ru.json"]
+    C3["content/en.json"]
+    T["src/template.mjs<br/>page structure"]
+    A["src/assets<br/>style.css, app.js, fonts"]
+    B["build.mjs"]
+    Q["tests/check.py"]
+  end
+  subgraph Release["dist/ = htdocs"]
+    H["15 HTML pages"]
+    X["index.html, 404.html, .htaccess"]
+    Y["assets/"]
+  end
+  C1 --> B
+  C2 --> B
+  C3 --> B
+  T --> B
+  A --> B
+  B -->|"checks equal keys, writes"| H
+  B --> X
+  B --> Y
+  Q -->|"tests in a browser"| Release
+  Release -->|"File Manager or FTP"| I["InfinityFree hosting"]
