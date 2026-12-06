@@ -22,3 +22,4 @@ Local release files, Chromium 158.0.8127.88.
 | T-16 | Content works without JavaScript; the form is replaced by a hint | NFR-08 | Pass |
 | T-17 | Entry page uses the browser language and survives blocked storage | FR-02, NFR-08 | Pass |
 | T-18 | Each page with assets is below 300 KB | NFR-06 | Pass |
+| T-19 | Header links are at least 44 px high on a phone | NFR-02, NFR-03 | Pass |

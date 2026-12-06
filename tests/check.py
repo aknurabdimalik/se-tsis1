@@ -210,9 +210,11 @@ def responsive(b, base):
 def missing(b, base):
     page = b.new_page()
     failed = []
-    response = page.goto(base + "en/no/such/page")
-    page.on("response", lambda r: failed.append(r.url) if r.status >= 400 else None)
+    url = base + "en/no/such/page"
+    page.on("response", lambda r: failed.append(r.url) if r.status >= 400 and r.url != url else None)
+    response = page.goto(url); page.wait_for_load_state("networkidle")
     assert response.status == 404
+    assert failed == [], failed
     assert page.eval_on_selector_all("a[data-lang]", "a => a.map(x => new URL(x.href).pathname)") == [f"/{l}/index.html" for l in LANGS]
     assert page.evaluate("getComputedStyle(document.body).backgroundColor") == "rgb(92, 15, 32)"
     page.close()
@@ -278,6 +280,15 @@ def entry(b, base):
 def weight(b, base):
     shared = sum(f.stat().st_size for f in (DIST / "assets").rglob("*") if f.suffix != ".txt")
     for path in ALL: assert shared + (DIST / path).stat().st_size < 300_000, path
+
+
+@test("T-19", "Header links are at least 44 px high on a phone", "NFR-02, NFR-03")
+def touch_targets(b, base):
+    for path in ALL:
+        page = open_page(b, base + path, PHONE)
+        heights = page.eval_on_selector_all(".top a", "a => a.map(x => x.getBoundingClientRect().height)")
+        assert min(heights) >= 44, (path, heights)
+        page.context.close()
 
 
 def main():

@@ -134,6 +134,7 @@ footer a { margin-right: 1rem; }
 @media (max-width: 47.99rem) {
   .top .wrap { flex-direction: column; align-items: flex-start; }
   .languages ul { margin-left: -.3rem; }
+  .top a { display: flex; align-items: center; min-height: 44px; }
   .stage { min-height: 33rem; }
   .curtain { width: 16%; }
   .title h1 { font-size: clamp(2.5rem, 11.5vw, 5rem); }

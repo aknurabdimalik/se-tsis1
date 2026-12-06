@@ -12,10 +12,10 @@
 | AC-08 | FR-08, NFR-04 | DD-02; `app.js` submit | T-07 | Pass |
 | AC-09 | NFR-03 | skip link, `:focus-visible` | T-08 | Pass |
 | AC-10 | NFR-03 | `prefers-reduced-motion` | T-11 | Pass |
-| AC-11 | NFR-01 | CSS grid and media queries | T-12 | Pass |
-| AC-12 | FR-11 | `404.html`, `.htaccess` | T-13 | Pass locally; M-04 on host |
+| AC-11 | NFR-01 | CSS grid and media queries | T-12, T-19, M-02 | Pass |
+| AC-12 | FR-11 | `404.html`, `.htaccess` | T-13 | Pass locally; on the host see M-04 |
 | AC-13 | NFR-04, NFR-05 | content classification | T-14 | Pass |
-| AC-14 | NFR-02, NFR-05 | whole release | T-01, T-15, M-04 | Pass locally; M-04 on host |
+| AC-14 | NFR-02, NFR-05 | whole release | T-01, T-15, M-01, M-02, M-04 | Pass locally; on the host see M-04 |
 | FR-10 | Privacy statement | `bodies.contact` | T-15 (anchor), inspection | Pass |
 | NFR-06 | Performance | subset fonts, no libraries | T-18 | Pass |
 | NFR-07 | Maintainability | key check in `build.mjs` | build | Pass |
