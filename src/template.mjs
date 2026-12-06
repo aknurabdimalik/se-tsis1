@@ -22,7 +22,7 @@ function head({ lang, title, desc, root, extra = "" }) {
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<meta name="theme-color" content="#3B3D25">
+<meta name="theme-color" content="#2A0710">
 <link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="${root}assets/fonts/stage-serif.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="${root}assets/style.css">

@@ -17,7 +17,7 @@ Local release files, Chromium 158.0.8127.88.
 | T-11 | Reduced motion switches the animation off | AC-10 | Pass |
 | T-12 | No horizontal scrolling at 360, 768, 1024 and 1440 px | AC-11, NFR-01 | Pass |
 | T-13 | Unknown address shows the three-language 404 page with working assets | AC-12 | Pass |
-| T-14 | Release and source contain no phone, GPA, grades, student ID or secrets | AC-13 | FAIL |
+| T-14 | Release and source contain no phone, GPA, grades, student ID or secrets | AC-13 | Pass |
 | T-15 | All local links, anchors and assets load; no third-party request or console error | AC-14, NFR-04, NFR-05 | Pass |
 | T-16 | Content works without JavaScript; the form is replaced by a hint | NFR-08 | Pass |
 | T-17 | Entry page uses the browser language and survives blocked storage | FR-02, NFR-08 | Pass |

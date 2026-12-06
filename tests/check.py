@@ -214,7 +214,7 @@ def missing(b, base):
     page.on("response", lambda r: failed.append(r.url) if r.status >= 400 else None)
     assert response.status == 404
     assert page.eval_on_selector_all("a[data-lang]", "a => a.map(x => new URL(x.href).pathname)") == [f"/{l}/index.html" for l in LANGS]
-    assert page.evaluate("getComputedStyle(document.body).backgroundColor") == "rgb(59, 61, 37)"
+    assert page.evaluate("getComputedStyle(document.body).backgroundColor") == "rgb(92, 15, 32)"
     page.close()
 
 
