@@ -14,6 +14,7 @@ A static personal website in Kazakh, Russian and English. Built for KBTU Softwar
 |---|---|
 | `content/*.json` | All text, one file per language, identical keys |
 | `src/template.mjs` | HTML structure of every page |
+| `src/art.mjs` | Illustrations as SVG |
 | `src/assets/` | CSS, JavaScript, favicon, fonts |
 | `site.config.json` | Public address and contact links |
 | `build.mjs` | Checks translations and writes `dist/` |
@@ -25,4 +26,4 @@ A static personal website in Kazakh, Russian and English. Built for KBTU Softwar
 Set `siteUrl` in `site.config.json`, run the build and upload the **contents** of `dist/` (including the hidden `.htaccess`) to `htdocs` on InfinityFree. The site must be at the root of the domain.
 
 ## License
-Code: MIT (`LICENSE`). Personal text in `content/`: all rights reserved by the author. Fira Sans: SIL Open Font License 1.1 (`src/assets/fonts/OFL.txt`).
+Code: MIT (`LICENSE`). Personal text in `content/`: all rights reserved by the author. Fira Sans and Stage Serif (a renamed subset of Lora): SIL Open Font License 1.1 (texts in `src/assets/fonts/`).

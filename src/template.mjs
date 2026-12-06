@@ -1,5 +1,9 @@
 // Page structure. All visible text comes from content/<lang>.json.
+import { art, curtain, props, valance } from "./art.mjs";
+
 export const PAGES = ["index", "education", "projects", "activities", "contact"];
+
+const HOBBY_ART = ["masks", "music", "film"];
 
 const CSP = "default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'";
 
@@ -18,9 +22,9 @@ function head({ lang, title, desc, root, extra = "" }) {
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<meta name="theme-color" content="#FFD60A">
+<meta name="theme-color" content="#3B3D25">
 <link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="${root}assets/fonts/fira-Black.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="${root}assets/fonts/stage-serif.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="${root}assets/style.css">
 <script src="${root}assets/app.js" defer></script>
 ${extra}</head>`;
@@ -35,16 +39,19 @@ const row = ([term, text]) => `<div><dt>${esc(term)}</dt><dd>${esc(text)}</dd></
 
 const bodies = {
   index(t, all) {
-    const phrase = ([text, target, label]) => {
+    const phrase = ([text, target]) => {
       if (!target) return esc(text);
       const [page, hash] = target.split("#");
-      return `<a class="mark" href="${page}.html${hash ? "#" + hash : ""}"><span class="mark-text">${esc(text)}</span> <span class="mark-label">${esc(label)}</span></a>`;
+      return `<a href="${page}.html${hash ? "#" + hash : ""}">${esc(text)}</a>`;
     };
-    return `<section class="hero"><div class="wrap">
-<div class="frame"><p class="frame-label">${esc(t.role)}</p><h1>${all.person.split(" ").map((w) => `<span>${esc(w)}</span>`).join(" ")}</h1><i></i><i></i><i></i><i></i></div>
-</div></section>
-<section class="wrap intro"><p class="lead">${t.intro.map(phrase).join("")}</p><p class="hint">${esc(t.hint)}</p></section>
-<section class="wrap split"><h2>${esc(t.nowTitle)}</h2><div><p>${esc(t.now)}</p><p><a class="button" href="contact.html">${esc(t.cta)}</a></p></div></section>`;
+    const cards = Object.entries(t.explore);
+    return `<section class="stage">
+${valance}<div class="light"></div>${curtain("left")}${curtain("right")}
+<div class="title"><h1>${all.person.split(" ").map((w) => `<span>${esc(w)}</span>`).join(" ")}</h1><p class="role">${esc(t.role)}</p></div>
+${props}</section>
+<section class="wrap intro"><p class="lead">${t.intro.map(phrase).join("")}</p></section>
+<section class="wrap"><h2>${esc(t.exploreTitle)}</h2><ul class="cards">${list(cards, ([page, text]) => `<li class="card">${art(page)}<div><h3><a href="${page}.html">${esc(all.nav[page])}</a></h3><p>${esc(text)}</p></div></li>`)}</ul></section>
+<section class="dark"><div class="wrap split"><h2>${esc(t.nowTitle)}</h2><div><p>${esc(t.now)}</p><a class="button" href="contact.html">${esc(t.cta)}</a></div></div></section>`;
   },
 
   education: (t) => `<ol class="entries wrap">${list(t.places, entry(2))}</ol>
@@ -53,16 +60,16 @@ ${list(t.groups, (g) => `<div class="split"><h3>${esc(g.name)}</h3><dl class="ro
 <section class="pale"><div class="wrap split"><h2>${esc(t.currentTitle)}</h2><ul class="plain">${list(t.current, (c) => `<li>${esc(c)}</li>`)}</ul></div></section>
 <section class="wrap split"><h2>${esc(t.skillsTitle)}</h2><dl class="rows">${list(t.skills, row)}</dl></section>`,
 
-  projects: (t, all, cfg) => `<ul class="projects wrap">${list(t.items, (p) => `<li>
-<h2>${esc(p.name)}</h2><div><p class="meta"><span class="status${p.progress ? " now" : ""}">${esc(p.progress ? t.progress : t.done)}</span> ${esc(p.meta)}</p>
+  projects: (t, all, cfg) => `<ul class="cards wrap">${list(t.items, (p) => `<li class="card">${art(p.art)}<div>
+<p class="status${p.progress ? " now" : ""}">${esc(p.progress ? t.progress : t.done)}</p><h2>${esc(p.name)}</h2><p class="meta">${esc(p.meta)}</p>
 <p>${esc(p.text)}</p></div></li>`)}</ul>
 <div class="wrap after"><a class="button" href="${esc(cfg.github)}" rel="me noopener">${esc(t.more)}</a></div>`,
 
   activities: (t) => `<section class="wrap"><h2>${esc(t.workTitle)}</h2><ul class="entries">${list(t.work, entry(3))}</ul></section>
 <section class="pale"><div class="wrap split"><h2>${esc(t.achTitle)}</h2><ul class="plain">${list(t.ach, (a) => `<li>${esc(a)}</li>`)}</ul></div></section>
 <section class="wrap split" id="clubs"><h2>${esc(t.clubTitle)}</h2><p>${esc(t.club)}</p></section>
-<section class="wrap split"><h2>${esc(t.hobbyTitle)}</h2><p>${esc(t.hobby)}</p></section>
-<section class="wrap split"><h2>${esc(t.planTitle)}</h2><dl class="rows">${list(t.plans, row)}</dl></section>`,
+<section class="wrap split"><h2>${esc(t.hobbyTitle)}</h2><ul class="hobbies">${list(t.hobby, (h, i) => `<li>${art(HOBBY_ART[i])}${esc(h)}</li>`)}</ul></section>
+<section class="dark"><div class="wrap split"><h2>${esc(t.planTitle)}</h2><dl class="rows">${list(t.plans, row)}</dl></div></section>`,
 
   contact: (t, all, cfg) => `<section class="wrap"><dl class="rows links">
 <div><dt>${esc(t.email)}</dt><dd><a href="mailto:${esc(cfg.email)}">${esc(cfg.email)}</a></dd></div>
@@ -90,7 +97,7 @@ export function renderPage(page, all, langs, cfg) {
       `\n<link rel="canonical" href="${base}/${all.code}/${file}">\n`
     : "";
   const current = (yes) => (yes ? ' aria-current="page"' : "");
-  const intro = page === "index" ? "" : `<div class="page-head"><div class="wrap"><h1>${esc(t.h1)}</h1>${t.intro ? `<p>${esc(t.intro)}</p>` : ""}</div></div>`;
+  const intro = page === "index" ? "" : `<div class="page-head">${valance}<div class="wrap"><h1>${esc(t.h1)}</h1>${t.intro ? `<p>${esc(t.intro)}</p>` : ""}</div></div>`;
   return `${head({ lang: all.code, title, desc: t.desc, root: "../", extra: alternates })}
 <body>
 <a class="skip" href="#main">${esc(all.skip)}</a>

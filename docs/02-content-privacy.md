@@ -13,7 +13,8 @@ All text is stored in `content/kk.json`, `content/ru.json` and `content/en.json`
 | Achievement, club, hobbies, plans | yes | yes | yes | Author's message | Author |
 | Validation messages, metadata, privacy statement | yes | yes | yes | Written for this site | Author |
 | Fira Sans typeface (subset) | shared | shared | shared | Mozilla / Carrois | SIL Open Font License 1.1 |
-| Favicon and annotation frame | shared | shared | shared | Drawn in code for this site | Author |
+| Stage Serif, a renamed subset of Lora | shared | shared | shared | The Lora Project Authors | SIL Open Font License 1.1 |
+| Favicon and illustrations | shared | shared | shared | Drawn in code for this site with the AI assistant | Author |
 
 There are no photographs, certificates or images by other people.
 

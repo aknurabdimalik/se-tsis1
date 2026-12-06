@@ -85,7 +85,7 @@ def first_screen(b, base):
     for size in (DESKTOP, PHONE):
         for lang in LANGS:
             page = open_page(b, f"{base}{lang}/index.html", size)
-            for selector in ("h1", ".frame-label", ".languages"):
+            for selector in ("h1", ".role", ".languages"):
                 box = page.locator(selector).bounding_box()
                 assert box["y"] >= 0 and box["y"] + box["height"] <= size["height"], (lang, selector)
             page.context.close()
@@ -98,7 +98,7 @@ def content(b, base):
         need = {
             "education": [p["name"] for p in t["education"]["places"]] + [t["education"]["doneTitle"], t["education"]["currentTitle"]] + [i[0] for g in t["education"]["groups"] for i in g["items"]],
             "projects": [x for p in t["projects"]["items"] for x in (p["name"], p["text"])],
-            "activities": [t["activities"][k] for k in ("workTitle", "club", "hobby", "planTitle")] + t["activities"]["ach"],
+            "activities": [t["activities"][k] for k in ("workTitle", "club", "planTitle")] + t["activities"]["ach"] + t["activities"]["hobby"],
         }
         for name, strings in need.items():
             page = open_page(b, f"{base}{lang}/{name}.html")
@@ -191,9 +191,9 @@ def contrast(b, base):
 
 @test("T-11", "Reduced motion switches the animation off", "AC-10")
 def motion(b, base):
-    for mode, running in (("reduce", "none"), ("no-preference", "draw")):
+    for mode, running in (("reduce", "none"), ("no-preference", "open-left")):
         page = open_page(b, base + "en/index.html", reduced_motion=mode)
-        assert page.evaluate("getComputedStyle(document.querySelector('.frame')).animationName") == running
+        assert page.evaluate("getComputedStyle(document.querySelector('.curtain')).animationName") == running
         page.context.close()
 
 
@@ -214,7 +214,7 @@ def missing(b, base):
     page.on("response", lambda r: failed.append(r.url) if r.status >= 400 else None)
     assert response.status == 404
     assert page.eval_on_selector_all("a[data-lang]", "a => a.map(x => new URL(x.href).pathname)") == [f"/{l}/index.html" for l in LANGS]
-    assert page.evaluate("getComputedStyle(document.body).backgroundColor") == "rgb(255, 214, 10)"
+    assert page.evaluate("getComputedStyle(document.body).backgroundColor") == "rgb(59, 61, 37)"
     page.close()
 
 

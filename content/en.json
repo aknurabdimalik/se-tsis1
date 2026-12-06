@@ -1,29 +1,288 @@
 {
- "code":"en","name":"English","short":"Eng","person":"Aknur Abdimalik",
- "skip":"Skip to content","navLabel":"Main navigation","langLabel":"Language","footer":"Made by Aknur Abdimalik with the help of an AI coding assistant, 2026.","footerPrivacy":"Privacy","sourceLabel":"GitHub profile",
- "nav":{"index":"Home","education":"Education","projects":"Projects","activities":"Activities","contact":"Contact"},
- "index":{"title":"Aknur Abdimalik, Information Systems student at KBTU","desc":"Personal website of Aknur Abdimalik, a third-year Information Systems student at KBTU in Almaty.","role":"Information Systems student",
-  "intro":[["I am a third-year student at "],["KBTU in Almaty","education","Education"],[". With my teammates I built "],["a tour booking website and a university system in Java","projects","Projects"],[", and this semester I am learning Flutter. I also "],["help school students prepare for the UNT and label data for machine learning","activities","Work"],[". Outside class I "],["debate","activities#clubs","Club"],[" and go to the theatre."]],
-  "hint":"Select a marked phrase to read more.",
-  "nowTitle":"What I am looking for","now":"I want to find an internship where I can learn from a working team. After my bachelor's degree I plan to apply for a master's programme.","cta":"Write to me"},
- "education":{"title":"Education","desc":"Aknur Abdimalik's studies: Information Systems at KBTU, high school in Konaev, completed and current subjects.","h1":"Education",
-  "places":[{"when":"2024 to 2028 (expected)","name":"Kazakh-British Technical University (KBTU), Almaty","text":"School of Information Technology and Engineering (SITE). Bachelor's programme in Information Systems, now in the third year."},{"when":"Finished in 2024","name":"Secondary school-gymnasium, Konaev","text":"I took part in mathematics olympiads and made an informatics project that won second place at a national contest."}],
-  "doneTitle":"Completed subjects","doneIntro":"Selected subjects from my first two years, with what each one is about.",
-  "groups":[{"name":"Programming","items":[["Programming Principles I and II","The basics of writing programs and breaking a problem into steps."],["Object-Oriented Programming and Design","Classes, interfaces and design patterns. Our team project was a university system in Java."],["Algorithms and Data Structures","Ways to store and process data, and how to compare their speed."],["Web Development","Building websites. Our group project was ZAMZAM.TRAVEL.KZ."]]},{"name":"Data and mathematics","items":[["Databases","Designing tables and working with data in SQL."],["Statistics","Describing data and drawing conclusions from samples."],["Calculus 1 and 2, Linear Algebra, Discrete Structures","The mathematics behind algorithms and data analysis."]]},{"name":"Systems and design","items":[["IT Infrastructure and Computer Networks","How devices are connected and how data travels between them."],["Computer Architecture","How a processor and memory carry out a program."],["Ethical Digital Design","How design choices affect the people who use a product."]]}],
-  "currentTitle":"Studying this semester","current":["Software Engineering","Mobile Application Development with Flutter 1","Cyber Security Fundamentals","Basics of Information Systems","Fundamentals of Business for Information Systems"],
-  "skillsTitle":"Skills and languages","skills":[["Programming","Python, Java, SQL; learning Dart and Flutter"],["Tools","GitHub, Android Studio, Cisco Packet Tracer"],["Languages","Kazakh (native), Russian (B2), English (B1)"]]},
- "projects":{"title":"Projects","desc":"Projects by Aknur Abdimalik: ZAMZAM.TRAVEL.KZ, a university system in Java, a Flutter app, Mini Taxi and Python games.","h1":"Projects","intro":"Most of these are team projects. I describe my own part where the work was shared.",
-  "done":"Finished","progress":"In progress",
-  "items":[{"name":"ZAMZAM.TRAVEL.KZ","progress":false,"meta":"Team project, Web Development course","text":"A website for a company that organises hajj and umrah trips, where visitors can book tours. I developed the frontend and designed the layout and structure of the pages."},{"name":"University Intranet System","progress":false,"meta":"Team of three, Object-Oriented Programming and Design course, Java 21","text":"A console system for managing a university. It has separate menus for five kinds of user: admin, manager, registrar, teacher and student. We used the Singleton, Factory, Builder, Observer and Decorator patterns."},{"name":"Mobile app in Flutter","progress":true,"meta":"Course project, Dart and Flutter","text":"A mobile app that I am making this semester in the Flutter course."},{"name":"Mini Taxi","progress":true,"meta":"Team project","text":"A taxi service. I started by writing tests, then moved to the frontend and added product features."},{"name":"Snake and a car game","progress":false,"meta":"Python, Pygame","text":"Two small 2D games."},{"name":"Anti-plagiarism project","progress":false,"meta":"School project, 11th grade","text":"An informatics project about detecting plagiarism. It won second place at the Daryn national contest of research projects."}],
-  "more":"More on my GitHub profile"},
- "activities":{"title":"Activities and plans","desc":"Aknur Abdimalik's work at JUZ40 ONLINE, achievements, debate club, hobbies and plans for the future.","h1":"Activities and plans",
-  "workTitle":"Work","work":[{"when":"Since December 2023","name":"Online curator, JUZ40 ONLINE","text":"I support school students who are preparing for the Unified National Testing (UNT). I have worked with more than 200 students."},{"when":"Since November 2026","name":"Data annotation, JUZ40 ONLINE IT team","text":"I label data that is used to train a machine learning model, and help to find its errors."}],
-  "achTitle":"Achievements","ach":["Second place at the Daryn national contest of research projects, with a project on anti-plagiarism (11th grade).","Took part in school mathematics olympiads."],
-  "clubTitle":"Debate","club":"I debate and am a member of the Altyn Sapa club at Al-Farabi Kazakh National University (KazNU).",
-  "hobbyTitle":"Free time","hobby":"I like going to the theatre, listening to music, and watching films and series.",
-  "planTitle":"Plans","plans":[["During my studies","Find an internship. I am still choosing the direction and the company."],["After the bachelor's degree","Apply for a master's programme."]]},
- "contact":{"title":"Contact","desc":"How to contact Aknur Abdimalik by email, LinkedIn or GitHub, and the privacy statement of this website.","h1":"Contact","intro":"Email is the best way to reach me. I am glad to hear about internships and student projects.",
-  "email":"Email","formTitle":"Write a message","formHint":"The button opens your mail app with the message ready. You send it yourself. Both fields are required.","fName":"Your name","fMsg":"Message","send":"Open in mail app","noJs":"The form needs JavaScript. You can write directly to the email address above.",
-  "errName":"Enter your name, at least 2 characters.","errMsg":"Write a message of at least 10 characters.","errLong":"Shorten the message to 1500 characters.","ok":"Your mail app should open now. If it does not, copy the address and write from any mailbox.","copy":"Copy email address","copied":"Address copied.","copyFail":"Copying is blocked. Select the address above and copy it.","subject":"Message from your website",
-  "privTitle":"Privacy","priv":["This website does not use analytics or advertising and does not load anything from other websites.","The form does not send your message to the website. It only prepares an email in your own mail app.","Your browser remembers the language you chose. You can delete this by clearing the site data.","The hosting provider, InfinityFree, may keep technical logs and set a technical cookie to protect the server."]}
+ "code": "en",
+ "name": "English",
+ "short": "Eng",
+ "person": "Aknur Abdimalik",
+ "skip": "Skip to content",
+ "navLabel": "Main navigation",
+ "langLabel": "Language",
+ "footer": "Made by Aknur Abdimalik with the help of an AI coding assistant, 2026.",
+ "footerPrivacy": "Privacy",
+ "sourceLabel": "GitHub profile",
+ "nav": {
+  "index": "Home",
+  "education": "Education",
+  "projects": "Projects",
+  "activities": "Activities",
+  "contact": "Contact"
+ },
+ "index": {
+  "title": "Aknur Abdimalik, Information Systems student at KBTU",
+  "desc": "Personal website of Aknur Abdimalik, a third-year Information Systems student at KBTU in Almaty.",
+  "role": "Information Systems student",
+  "intro": [
+   [
+    "I am a third-year student at "
+   ],
+   [
+    "KBTU in Almaty",
+    "education"
+   ],
+   [
+    ". With my teammates I built "
+   ],
+   [
+    "a tour booking website and a university system in Java",
+    "projects"
+   ],
+   [
+    ", and this semester I am learning Flutter. I also "
+   ],
+   [
+    "help school students prepare for the UNT and label data for machine learning",
+    "activities"
+   ],
+   [
+    ". Outside class I "
+   ],
+   [
+    "debate",
+    "activities#clubs"
+   ],
+   [
+    " and go to the theatre."
+   ]
+  ],
+  "nowTitle": "What I am looking for",
+  "now": "I want to find an internship where I can learn from a working team. After my bachelor's degree I plan to apply for a master's programme.",
+  "cta": "Write to me",
+  "exploreTitle": "Look around",
+  "explore": {
+   "education": "Where I study and what I have learned",
+   "projects": "What I have built with my teams",
+   "activities": "Work, debate, theatre and plans"
+  }
+ },
+ "education": {
+  "title": "Education",
+  "desc": "Aknur Abdimalik's studies: Information Systems at KBTU, high school in Konaev, completed and current subjects.",
+  "h1": "Education",
+  "places": [
+   {
+    "when": "2024 to 2028 (expected)",
+    "name": "Kazakh-British Technical University (KBTU), Almaty",
+    "text": "School of Information Technology and Engineering (SITE). Bachelor's programme in Information Systems, now in the third year."
+   },
+   {
+    "when": "Finished in 2024",
+    "name": "Secondary school-gymnasium, Konaev",
+    "text": "I took part in mathematics olympiads and made an informatics project that won second place at a national contest."
+   }
+  ],
+  "doneTitle": "Completed subjects",
+  "doneIntro": "Selected subjects from my first two years, with what each one is about.",
+  "groups": [
+   {
+    "name": "Programming",
+    "items": [
+     [
+      "Programming Principles I and II",
+      "The basics of writing programs and breaking a problem into steps."
+     ],
+     [
+      "Object-Oriented Programming and Design",
+      "Classes, interfaces and design patterns. Our team project was a university system in Java."
+     ],
+     [
+      "Algorithms and Data Structures",
+      "Ways to store and process data, and how to compare their speed."
+     ],
+     [
+      "Web Development",
+      "Building websites. Our group project was ZAMZAM.TRAVEL.KZ."
+     ]
+    ]
+   },
+   {
+    "name": "Data and mathematics",
+    "items": [
+     [
+      "Databases",
+      "Designing tables and working with data in SQL."
+     ],
+     [
+      "Statistics",
+      "Describing data and drawing conclusions from samples."
+     ],
+     [
+      "Calculus 1 and 2, Linear Algebra, Discrete Structures",
+      "The mathematics behind algorithms and data analysis."
+     ]
+    ]
+   },
+   {
+    "name": "Systems and design",
+    "items": [
+     [
+      "IT Infrastructure and Computer Networks",
+      "How devices are connected and how data travels between them."
+     ],
+     [
+      "Computer Architecture",
+      "How a processor and memory carry out a program."
+     ],
+     [
+      "Ethical Digital Design",
+      "How design choices affect the people who use a product."
+     ]
+    ]
+   }
+  ],
+  "currentTitle": "Studying this semester",
+  "current": [
+   "Software Engineering",
+   "Mobile Application Development with Flutter 1",
+   "Cyber Security Fundamentals",
+   "Basics of Information Systems",
+   "Fundamentals of Business for Information Systems"
+  ],
+  "skillsTitle": "Skills and languages",
+  "skills": [
+   [
+    "Programming",
+    "Python, Java, SQL; learning Dart and Flutter"
+   ],
+   [
+    "Tools",
+    "GitHub, Android Studio, Cisco Packet Tracer"
+   ],
+   [
+    "Languages",
+    "Kazakh (native), Russian (B2), English (B1)"
+   ]
+  ]
+ },
+ "projects": {
+  "title": "Projects",
+  "desc": "Projects by Aknur Abdimalik: ZAMZAM.TRAVEL.KZ, a university system in Java, a Flutter app, Mini Taxi and Python games.",
+  "h1": "Projects",
+  "intro": "Most of these are team projects. I describe my own part where the work was shared.",
+  "done": "Finished",
+  "progress": "In progress",
+  "items": [
+   {
+    "name": "ZAMZAM.TRAVEL.KZ",
+    "progress": false,
+    "meta": "Team project, Web Development course",
+    "text": "A website for a company that organises hajj and umrah trips, where visitors can book tours. I developed the frontend and designed the layout and structure of the pages.",
+    "art": "trip"
+   },
+   {
+    "name": "University Intranet System",
+    "progress": false,
+    "meta": "Team of three, Object-Oriented Programming and Design course, Java 21",
+    "text": "A console system for managing a university. It has separate menus for five kinds of user: admin, manager, registrar, teacher and student. We used the Singleton, Factory, Builder, Observer and Decorator patterns.",
+    "art": "university"
+   },
+   {
+    "name": "Mobile app in Flutter",
+    "progress": true,
+    "meta": "Course project, Dart and Flutter",
+    "text": "A mobile app that I am making this semester in the Flutter course.",
+    "art": "phone"
+   },
+   {
+    "name": "Mini Taxi",
+    "progress": true,
+    "meta": "Team project",
+    "text": "A taxi service. I started by writing tests, then moved to the frontend and added product features.",
+    "art": "taxi"
+   },
+   {
+    "name": "Snake and a car game",
+    "progress": false,
+    "meta": "Python, Pygame",
+    "text": "Two small 2D games.",
+    "art": "snake"
+   },
+   {
+    "name": "Anti-plagiarism project",
+    "progress": false,
+    "meta": "School project, 11th grade",
+    "text": "An informatics project about detecting plagiarism. It won second place at the Daryn national contest of research projects.",
+    "art": "papers"
+   }
+  ],
+  "more": "More on my GitHub profile"
+ },
+ "activities": {
+  "title": "Activities and plans",
+  "desc": "Aknur Abdimalik's work at JUZ40 ONLINE, achievements, debate club, hobbies and plans for the future.",
+  "h1": "Activities and plans",
+  "workTitle": "Work",
+  "work": [
+   {
+    "when": "Since December 2023",
+    "name": "Online curator, JUZ40 ONLINE",
+    "text": "I support school students who are preparing for the Unified National Testing (UNT). I have worked with more than 200 students."
+   },
+   {
+    "when": "Since November 2026",
+    "name": "Data annotation, JUZ40 ONLINE IT team",
+    "text": "I label data that is used to train a machine learning model, and help to find its errors."
+   }
+  ],
+  "achTitle": "Achievements",
+  "ach": [
+   "Second place at the Daryn national contest of research projects, with a project on anti-plagiarism (11th grade).",
+   "Took part in school mathematics olympiads."
+  ],
+  "clubTitle": "Debate",
+  "club": "I debate and am a member of the Altyn Sapa club at Al-Farabi Kazakh National University (KazNU).",
+  "hobbyTitle": "Free time",
+  "hobby": [
+   "Theatre",
+   "Music",
+   "Films and series"
+  ],
+  "planTitle": "Plans",
+  "plans": [
+   [
+    "During my studies",
+    "Find an internship. I am still choosing the direction and the company."
+   ],
+   [
+    "After the bachelor's degree",
+    "Apply for a master's programme."
+   ]
+  ]
+ },
+ "contact": {
+  "title": "Contact",
+  "desc": "How to contact Aknur Abdimalik by email, LinkedIn or GitHub, and the privacy statement of this website.",
+  "h1": "Contact",
+  "intro": "Email is the best way to reach me. I am glad to hear about internships and student projects.",
+  "email": "Email",
+  "formTitle": "Write a message",
+  "formHint": "The button opens your mail app with the message ready. You send it yourself. Both fields are required.",
+  "fName": "Your name",
+  "fMsg": "Message",
+  "send": "Open in mail app",
+  "noJs": "The form needs JavaScript. You can write directly to the email address above.",
+  "errName": "Enter your name, at least 2 characters.",
+  "errMsg": "Write a message of at least 10 characters.",
+  "errLong": "Shorten the message to 1500 characters.",
+  "ok": "Your mail app should open now. If it does not, copy the address and write from any mailbox.",
+  "copy": "Copy email address",
+  "copied": "Address copied.",
+  "copyFail": "Copying is blocked. Select the address above and copy it.",
+  "subject": "Message from your website",
+  "privTitle": "Privacy",
+  "priv": [
+   "This website does not use analytics or advertising and does not load anything from other websites.",
+   "The form does not send your message to the website. It only prepares an email in your own mail app.",
+   "Your browser remembers the language you chose. You can delete this by clearing the site data.",
+   "The hosting provider, InfinityFree, may keep technical logs and set a technical cookie to protect the server."
+  ]
+ }
 }

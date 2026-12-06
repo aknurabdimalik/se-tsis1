@@ -4,7 +4,7 @@
 |---|---|---|---|---|
 | AC-01 | FR-02, FR-03 | DD-01; `renderPage`, language links | T-02 | Pass |
 | AC-02 | FR-02 | `head()`, `content/*.json` | T-03 | Pass |
-| AC-03 | FR-01 | `bodies.index`, `.frame` | T-04 | Pass |
+| AC-03 | FR-01 | `bodies.index`, `.stage` | T-04 | Pass |
 | AC-04 | FR-04, FR-05 | `bodies.education` | T-05, T-14 | Pass |
 | AC-05 | FR-06 | `bodies.projects` | T-05 | Pass |
 | AC-06 | FR-07 | `bodies.activities` | T-05 | Pass |
