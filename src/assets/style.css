@@ -91,7 +91,7 @@ section > .split { padding-top: 2rem; }
 label { display: block; margin-bottom: .35rem; font-weight: 600; }
 input, textarea { width: 100%; max-width: 36rem; padding: .75rem; border: 2px solid var(--ink); border-radius: 0; background: #fff; color: inherit; font: inherit; }
 [aria-invalid="true"] { border-color: #a30000; }
-.error { min-height: 1.55em; margin-bottom: .5rem; color: #a30000; font-weight: 600; }
+.error { min-height: 1.55em; margin: .5rem 0; color: #a30000; font-weight: 600; }
 #form-status { margin-top: 1rem; }
 
 footer { background: var(--ink); color: #fff; padding-block: 2rem; font-size: 1rem; }
