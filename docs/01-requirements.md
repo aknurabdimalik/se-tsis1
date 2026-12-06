@@ -70,6 +70,7 @@ A public personal website with five main pages (Home, Education, Projects, Activ
 | Must | Outside user test, author's translation review | NFR-02, 03 | 2 |
 | Must | Agentic code review and resulting changes | NFR-05, 07 | 2 |
 | Must | Deployment and checks on the public address | AC-14 | 2 |
+| Must | New visual design after the author's feedback | FR-01, NFR-02 | 2 |
 | Could | Photograph, project screenshots | | later |
 | Could | Fourth language (Turkish) | | later |
 | Won't | Login, database, analytics | | excluded |

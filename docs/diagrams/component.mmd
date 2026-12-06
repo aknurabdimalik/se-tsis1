@@ -4,6 +4,7 @@ flowchart LR
     C2["content/ru.json"]
     C3["content/en.json"]
     T["src/template.mjs<br/>page structure"]
+    G["src/art.mjs<br/>illustrations"]
     A["src/assets<br/>style.css, app.js, fonts"]
     B["build.mjs"]
     Q["tests/check.py"]
@@ -16,6 +17,7 @@ flowchart LR
   C1 --> B
   C2 --> B
   C3 --> B
+  G --> T
   T --> B
   A --> B
   B -->|"checks equal keys, writes"| H
